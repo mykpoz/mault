@@ -263,6 +263,7 @@ export * from "./interfaces/led-rules.interface";
 export * from "./constants/led-rules.constant";
 export * from "./interfaces/integrations.interface";
 export * from "./constants/integrations.constant";
+export * from "./lib/random-uuid";
 export * from "./interfaces/api-keys.interface";
 export * from "./constants/api-keys.constant";
 export * from "./interfaces/sync-api-keys.interface";
