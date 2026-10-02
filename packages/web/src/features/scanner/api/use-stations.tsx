@@ -1,4 +1,5 @@
 import { usePiHostState } from "@/hooks/use-pi-host";
+import { randomUUID } from "@magic-vault/shared";
 import { billingQueryOptions } from "@/features/billing/api/billing";
 import { useOrg } from "@/features/companies/api/use-organization";
 import { useDesktopRunsVisionModels } from "@/features/scanner/lib/desktop-vision";
@@ -39,7 +40,7 @@ export const StationContext = createContext<StationContextValue | null>(null);
 
 function newStation(collectionGuid: string | null = null): StationState {
   return {
-    id: crypto.randomUUID(),
+    id: randomUUID(),
     deviceGuid: null,
     collectionGuid,
     cameraId: null,
